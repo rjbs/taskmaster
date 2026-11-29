@@ -17,6 +17,11 @@ site_url: https://semiotic.systems/taskmaster/
 # The primary color is what tells this site apart from its siblings.
 theme:
   palette:
+    - media: "(prefers-color-scheme)"
+      primary: blue
+      toggle:
+        icon: material/brightness-auto
+        name: Switch to light mode
     - media: "(prefers-color-scheme: light)"
       scheme: default
       primary: blue
@@ -28,7 +33,7 @@ theme:
       primary: blue
       toggle:
         icon: material/brightness-4
-        name: Switch to light mode
+        name: Switch to system preference
 
 nav:
   - Home: index.md
